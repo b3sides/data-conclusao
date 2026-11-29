@@ -3,7 +3,6 @@
 Inclui no fim de cada tarefa sua data de conclusão.
 
 Mod para o Claude Code que mostra a data e a hora em que cada tarefa termina.
-Mod para o Claude Code que mostra a data e a hora em que cada tarefa termina.
 
 - Abaixo de cada resposta do Claude aparece uma linha como `✅ Concluída em 29/11/2026 às 14:05:09 (duração 1m 5s)` (ou `⏹ Interrompida em …`).
 - Acima do prompt fica uma faixa com a última conclusão, e a barra de status mostra `Última tarefa: …`.
