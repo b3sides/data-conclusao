@@ -1,0 +1,1 @@
+{ "name": "data-conclusao", "version": "0.1.0", "description": "Mostra a data e hora de conclusão de cada tarefa, abaixo da resposta do Claude e acima do prompt", "types": "./types/index.d.ts" }

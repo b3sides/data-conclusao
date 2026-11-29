@@ -1,0 +1,5 @@
+{
+  "name": "b3sides-mods",
+  "owner": { "name": "b3sides" },
+  "plugins": [{ "name": "data-conclusao", "source": "./" }]
+}
