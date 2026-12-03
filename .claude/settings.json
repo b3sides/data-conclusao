@@ -3,7 +3,7 @@
     "PostToolUse": [{
       "matcher": "Edit|Write",
       "hooks": [{ "type": "command",
-        "command": "cd \"$CLAUDE_PROJECT_DIR\" && claude plugin validate . >/dev/null && claude plugin test . 2>&1 | tail -5" }]
+        "command": "cd \"$CLAUDE_PROJECT_DIR\" && out=$(claude plugin validate . 2>&1 && claude plugin test . 2>&1) || { echo \"$out\" | tail -15 >&2; exit 2; }" }]
     }]
   }
 }
