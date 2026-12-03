@@ -1,0 +1,9 @@
+{
+  "hooks": {
+    "PostToolUse": [{
+      "matcher": "Edit|Write",
+      "hooks": [{ "type": "command",
+        "command": "cd \"$CLAUDE_PROJECT_DIR\" && claude plugin validate . >/dev/null && claude plugin test . 2>&1 | tail -5" }]
+    }]
+  }
+}
